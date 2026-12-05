@@ -30,12 +30,20 @@ Coins are used daily in the Philippines, for example in jeepney fares and small 
 
 **Architecture sketch**
 
-```mermaid
-flowchart TD
-    A["Input photo, resized to 640 x 640"] --> B["Backbone: extracts visual features"]
-    B --> C["Neck: combines features across scales"]
-    C --> D["Head: predicts boxes and classes"]
-    D --> E["Coins labeled, then values added up"]
+```text
+Input photo, resized to 640 x 640
+                |
+                v
+Backbone: extracts visual features
+                |
+                v
+Neck: combines features across scales
+                |
+                v
+Head: predicts boxes and classes
+                |
+                v
+Coins labeled, then values added up
 ```
 
 - **Model:** YOLOv8n and YOLO11n, both pretrained and fine-tuned on the coin data.

@@ -21,7 +21,7 @@ Coins are used daily in the Philippines, for example in jeepney fares and small 
 
 ## 4. Dataset Plan
 
-- **Source:** my own coin photos (target: 250), supplemented by the [coin detection dataset](https://universe.roboflow.com/yolo-ocqoo/coin-detection-6ybsj) on Roboflow Universe (800 images before filtering, CC BY 4.0).
+- **Source:** my own coin photos (target: 200), supplemented by the [coin detection dataset](https://universe.roboflow.com/yolo-ocqoo/coin-detection-6ybsj) on Roboflow Universe (800 images before filtering, CC BY 4.0).
 - **Classes:** ₱1, ₱5, ₱10 and ₱20.
 - **Acquisition:** photograph both sides of the coins on varied backgrounds, angles and lighting. Download the public dataset, remove images containing old-series or centavo coins, check its labels and label my own photos.
 - **Split:** 70% training, 15% validation, 15% testing. Near-identical photos stay in one set. Final testing uses my own photos.

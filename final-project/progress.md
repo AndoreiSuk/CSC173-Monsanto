@@ -1,7 +1,7 @@
 # CSC173 Deep Computer Vision Project Progress Report
 **Student:** Andrey Gwynn N. Monsanto, 2021-2028  
 **Date:** December 14, 2026  
-**Repository:** https://github.com/yourusername/CSC173-DeepCV-Monsanto  
+**Repository:** https://github.com/AndoreiSuk/CSC173-Monsanto
 
 ## 📊 Current Status
 | Milestone | Status | Notes |

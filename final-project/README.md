@@ -248,4 +248,4 @@ Pillow>=10.4.0
 ---
 
 ## GitHub Pages
-View this project site: [https://andoreisuk.github.io/CSC173-Monsanto/final-project/](https://andoreisuk.github.io/CSC173-Monsanto/final-project/)
+View this project site: [[https://andoreisuk.github.io/CSC173-Monsanto/final-project/](https://andoreisuk.github.io/CSC173-Monsanto/final-project/)](https://github.com/AndoreiSuk/CSC173-Monsanto/tree/main/final-project)
